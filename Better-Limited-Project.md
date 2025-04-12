@@ -1,7 +1,7 @@
 ## What is IVESE
 Hong Kong Institute of Vocational Education - Higher Diploma in Software Engineering
 ## What is this project about
-This is a system development project for my first year study in IVESE. The context is business case study in which students are the developers of an imaginary software consulting firm and need to develop a management system for an imaginary retail called Better Limited. For more information, see the design specification https://github.com/ryderyip/Better-Limited-Project/blob/main/Design_Specification_SE1C_Group22.pdf. You may see the final report for more details, but beware it contains more meaningless stuff written for the course requirement. Here are a few diagrams and UI of the system.
+This is a system development project for my first year study in IVESE. The context is business case study in which students are the developers of an imaginary software consulting firm and need to develop a management system for an imaginary retail called Better Limited. For more information, see the design specification https://github.com/ryderyip/Better-Limited-Project/blob/main/Design_Specification_SE1C_Group22.pdf. You may see the final report for more details, but beware it contains more meaningless stuff written for the course requirement. Here are a few diagrams and UI of the system. The final report document contains all other diagrams.
 
 Entity Relation Diagram ERD
 ![ERD](https://github.com/user-attachments/assets/bd963948-7494-4bb0-a9bb-6fcde32a66c0)
